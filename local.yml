@@ -1,0 +1,7 @@
+---
+- name: Machine baseline
+  hosts: localhost
+  connection: local
+  become: true
+  gather_facts: true
+  tasks: []
